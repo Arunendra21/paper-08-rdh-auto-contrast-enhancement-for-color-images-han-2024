@@ -1,0 +1,70 @@
+{
+  "lena": {
+    "2": {
+      "embedded_bits": 32181,
+      "bpp": 0.12276,
+      "psnr": 42.223,
+      "rms_orig": 47.855,
+      "rms_enh": 49.188,
+      "reversible": true
+    },
+    "4": {
+      "embedded_bits": 62139,
+      "bpp": 0.23704,
+      "psnr": 36.868,
+      "rms_orig": 47.855,
+      "rms_enh": 50.699,
+      "reversible": true
+    },
+    "6": {
+      "embedded_bits": 90870,
+      "bpp": 0.34664,
+      "psnr": 33.462,
+      "rms_orig": 47.855,
+      "rms_enh": 52.175,
+      "reversible": true
+    },
+    "8": {
+      "embedded_bits": 118719,
+      "bpp": 0.45288,
+      "psnr": 31.001,
+      "rms_orig": 47.855,
+      "rms_enh": 53.742,
+      "reversible": true
+    }
+  },
+  "baboon": {
+    "2": {
+      "embedded_bits": 12969,
+      "bpp": 0.04947,
+      "psnr": 48.229,
+      "rms_orig": 42.312,
+      "rms_enh": 42.742,
+      "reversible": true
+    },
+    "4": {
+      "embedded_bits": 12969,
+      "bpp": 0.04947,
+      "psnr": 48.229,
+      "rms_orig": 42.312,
+      "rms_enh": 42.742,
+      "reversible": true
+    },
+    "6": {
+      "embedded_bits": 12969,
+      "bpp": 0.04947,
+      "psnr": 48.229,
+      "rms_orig": 42.312,
+      "rms_enh": 42.742,
+      "reversible": true
+    },
+    "8": {
+      "embedded_bits": 12969,
+      "bpp": 0.04947,
+      "psnr": 48.229,
+      "rms_orig": 42.312,
+      "rms_enh": 42.742,
+      "reversible": true
+    }
+  }
+}
